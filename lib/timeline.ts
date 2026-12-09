@@ -147,6 +147,20 @@ export function makeUnits(
   }
   return { units, total, unknown };
 }
+/** Runtime the catalog lists for a work or one of its episodes, in seconds. */
+export function sourceRuntimeOf(work: Work, unitId: string): number | null {
+  if (!work.episodes.length) return work.runtime;
+  return work.episodes.find((e) => e.id === unitId)?.runtime ?? null;
+}
+/**
+ * Explains why a unit's length differs from the catalog, or '' when it matches.
+ * Compares actual lengths rather than `runtimeOverrides`: group progress stores every
+ * course length there, so its presence alone does not mean anything was customised.
+ */
+export function runtimeNote(unit: Unit, work: Work, inGroup: boolean): string {
+  if (unit.duration === sourceRuntimeOf(work, unit.id)) return '';
+  return inGroup ? '모임 러닝타임 적용 중' : '내 러닝타임 적용 중';
+}
 export function locate(units: Unit[], position: number): { unit: Unit; seconds: number } | null {
   if (!units.length) return null;
   const total = units[units.length - 1].start + units[units.length - 1].duration;

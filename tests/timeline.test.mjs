@@ -7,9 +7,12 @@ import {
   makeUnits,
   locate,
   parseTime,
+  runtimeNote,
   sanitizeProfile,
   secondsText,
+  sourceRuntimeOf,
 } from '../lib/timeline.ts';
+import { createCourse, scopeProfile } from '../lib/social.ts';
 const { works } = JSON.parse(
   fs.readFileSync(new URL('../data/catalog.json', import.meta.url), 'utf8'),
 );
@@ -139,4 +142,31 @@ test('time validation and profile bounds prevent malformed records', () => {
   assert.equal(clean.offsets['invalid-id'], undefined);
   assert.equal(clean.current.seconds, works.find((w) => w.id === 'movie-1').runtime);
   assert.equal(sanitizeProfile({ ...p, rate: 0 }, works), null);
+});
+test('custom runtime note appears only when a unit is longer or shorter than the catalog', () => {
+  const ironMan = works.find((w) => w.id === 'movie-1');
+  const wanda = works.find((w) => w.id === 'wandavision-s1');
+  assert.equal(sourceRuntimeOf(ironMan, 'movie-1'), ironMan.runtime);
+  assert.equal(sourceRuntimeOf(wanda, wanda.episodes[2].id), wanda.episodes[2].runtime);
+  assert.equal(sourceRuntimeOf(wanda, 'missing-episode'), null);
+
+  const [plain] = makeUnits([ironMan]).units;
+  assert.equal(runtimeNote(plain, ironMan, false), '');
+  assert.equal(runtimeNote(plain, ironMan, true), '');
+  const [custom] = makeUnits([ironMan], { 'movie-1': ironMan.runtime + 240 }).units;
+  assert.equal(runtimeNote(custom, ironMan, false), '내 러닝타임 적용 중');
+  assert.equal(runtimeNote(custom, ironMan, true), '모임 러닝타임 적용 중');
+
+  // Group progress stores every course length as an override; that alone is not a custom runtime.
+  const course = createCourse(defaultProfile(), works);
+  const scoped = scopeProfile(defaultProfile(), course, works);
+  assert.equal(scoped.runtimeOverrides['movie-1'], ironMan.runtime);
+  const unit = course.units.find((u) => u.id === 'movie-1');
+  assert.equal(runtimeNote(unit, ironMan, true), '');
+  const customCourse = createCourse(
+    { ...defaultProfile(), runtimeOverrides: { 'movie-1': ironMan.runtime + 240 } },
+    works,
+  );
+  const customUnit = customCourse.units.find((u) => u.id === 'movie-1');
+  assert.equal(runtimeNote(customUnit, ironMan, true), '모임 러닝타임 적용 중');
 });

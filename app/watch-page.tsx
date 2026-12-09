@@ -23,7 +23,9 @@ import {
   secondsText,
   humanTime,
   parseTime,
+  runtimeNote,
   sanitizeProfile,
+  sourceRuntimeOf,
   type Work,
   type Profile,
   type Filters,
@@ -224,6 +226,8 @@ export default function WatchPage({
       )
     : 0;
   const activeWork = activeUnit ? byId.get(activeUnit.workId) : released[0];
+  const activeRuntimeNote =
+    activeUnit && activeWork ? runtimeNote(activeUnit, activeWork, !!room) : '';
   const globalPosition = activeUnit ? activeUnit.start + localSeconds : 0;
   const remaining = Math.max(0, course.total - globalPosition) / profile.rate;
   const allRemaining =
@@ -574,10 +578,9 @@ export default function WatchPage({
         : '',
     );
   };
-  const selectedPart = editing?.episodes.find((e) => e.id === editUnit);
   const sourceRuntime =
     groupCourse?.units.find((u) => u.id === editUnit)?.duration ??
-    (editing?.episodes.length ? (selectedPart?.runtime ?? null) : (editing?.runtime ?? null));
+    (editing ? sourceRuntimeOf(editing, editUnit) : null);
   const applyEditor = () => {
     if (!editing || editing.status === 'upcoming') return;
     const seconds = parseTime(editTime),
@@ -1155,7 +1158,7 @@ export default function WatchPage({
                 {activeWork.releaseDate || '공개일 미정'} · {activeWork.region}
                 <br />
                 {activeWork.runtimeSource}
-                {profile.runtimeOverrides[activeUnit?.id || ''] ? ' · 내 러닝타임 적용 중' : ''}
+                {activeRuntimeNote && ' · ' + activeRuntimeNote}
               </p>
               <div className="context-links">
                 <button className="text-button" onClick={() => openEditor(activeWork)}>
