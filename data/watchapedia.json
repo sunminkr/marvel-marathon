@@ -1,0 +1,1041 @@
+{
+  "checkedAt": "2026-12-02",
+  "ratings": {
+    "movie-59": {
+      "score": 3.6,
+      "votes": 285739,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mXOglad",
+      "sourceTitle": "엑스맨  2",
+      "sourceYear": 2003
+    },
+    "movie-43": {
+      "score": 3.8,
+      "votes": 605970,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mBOkqE5",
+      "sourceTitle": "스파이더맨 2",
+      "sourceYear": 2004
+    },
+    "movie-60": {
+      "score": 3.6,
+      "votes": 329743,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mM5rVR5",
+      "sourceTitle": "엑스맨: 최후의 전쟁",
+      "sourceYear": 2006
+    },
+    "movie-44": {
+      "score": 3.6,
+      "votes": 536994,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mgOA3E5",
+      "sourceTitle": "스파이더맨 3",
+      "sourceYear": 2007
+    },
+    "movie-1": {
+      "score": 4.2,
+      "votes": 1507181,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/m5XMeBW",
+      "sourceTitle": "아이언맨",
+      "sourceYear": 2008
+    },
+    "movie-2": {
+      "score": 3.4,
+      "votes": 270281,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mWpmnxO",
+      "sourceTitle": "인크레더블 헐크",
+      "sourceYear": 2008
+    },
+    "movie-61": {
+      "score": 3.5,
+      "votes": 390761,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mdRL4bW",
+      "sourceTitle": "엑스맨 탄생: 울버린",
+      "sourceYear": 2009
+    },
+    "movie-3": {
+      "score": 3.9,
+      "votes": 1019357,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/m5eQyz5",
+      "sourceTitle": "아이언맨 2",
+      "sourceYear": 2010
+    },
+    "movie-4": {
+      "score": 3.6,
+      "votes": 734153,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mWpJoad",
+      "sourceTitle": "토르: 천둥의 신",
+      "sourceYear": 2011
+    },
+    "movie-62": {
+      "score": 3.9,
+      "votes": 586059,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mOoZDLW",
+      "sourceTitle": "엑스맨: 퍼스트 클래스",
+      "sourceYear": 2011
+    },
+    "movie-5": {
+      "score": 3.7,
+      "votes": 620995,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/m5Gk725",
+      "sourceTitle": "퍼스트 어벤져",
+      "sourceYear": 2011
+    },
+    "movie-45": {
+      "score": 3.8,
+      "votes": 1006442,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mdR7xv5",
+      "sourceTitle": "어메이징 스파이더맨",
+      "sourceYear": 2012
+    },
+    "movie-7": {
+      "score": 4.1,
+      "votes": 1091967,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mdKmrJW",
+      "sourceTitle": "아이언맨 3",
+      "sourceYear": 2013
+    },
+    "movie-63": {
+      "score": 3.1,
+      "votes": 215816,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/md7M8PW",
+      "sourceTitle": "더 울버린",
+      "sourceYear": 2013
+    },
+    "movie-8": {
+      "score": 3.6,
+      "votes": 528440,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/m5ejMyW",
+      "sourceTitle": "토르: 다크 월드",
+      "sourceYear": 2013
+    },
+    "movie-9": {
+      "score": 3.9,
+      "votes": 626594,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mWpkJw5",
+      "sourceTitle": "캡틴 아메리카: 윈터 솔져",
+      "sourceYear": 2014
+    },
+    "movie-55": {
+      "score": 3.7,
+      "votes": 535059,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mO0rl15",
+      "sourceTitle": "어메이징 스파이더맨 2",
+      "sourceYear": 2014
+    },
+    "movie-46": {
+      "score": 4,
+      "votes": 411944,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/m5DAkBW",
+      "sourceTitle": "엑스맨: 데이즈 오브 퓨처 패스트",
+      "sourceYear": 2014
+    },
+    "movie-10": {
+      "score": 4,
+      "votes": 808466,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mW9xB85",
+      "sourceTitle": "가디언즈 오브 갤럭시",
+      "sourceYear": 2014
+    },
+    "movie-11": {
+      "score": 3.8,
+      "votes": 559249,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/m5xYKqW",
+      "sourceTitle": "어벤져스: 에이지 오브 울트론",
+      "sourceYear": 2015
+    },
+    "movie-12": {
+      "score": 3.8,
+      "votes": 736185,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mOANbld",
+      "sourceTitle": "앤트맨",
+      "sourceYear": 2015
+    },
+    "movie-47": {
+      "score": 3.9,
+      "votes": 550536,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mWJjpQW",
+      "sourceTitle": "데드풀",
+      "sourceYear": 2016
+    },
+    "movie-13": {
+      "score": 3.9,
+      "votes": 374368,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mOl44bQ",
+      "sourceTitle": "캡틴 아메리카: 시빌 워",
+      "sourceYear": 2016
+    },
+    "movie-14": {
+      "score": 3.8,
+      "votes": 548655,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mdBzV9D",
+      "sourceTitle": "닥터 스트레인지",
+      "sourceYear": 2016
+    },
+    "movie-49": {
+      "score": 4,
+      "votes": 163633,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mO1VPPV",
+      "sourceTitle": "로건",
+      "sourceYear": 2017
+    },
+    "movie-15": {
+      "score": 3.8,
+      "votes": 281054,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mObGr9R",
+      "sourceTitle": "가디언즈 오브 갤럭시 VOL. 2",
+      "sourceYear": 2017
+    },
+    "movie-16": {
+      "score": 4.1,
+      "votes": 957400,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/m5Qq28G",
+      "sourceTitle": "스파이더맨: 홈커밍",
+      "sourceYear": 2017
+    },
+    "movie-17": {
+      "score": 3.8,
+      "votes": 243843,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mdBzrpD",
+      "sourceTitle": "토르: 라그나로크",
+      "sourceYear": 2017
+    },
+    "movie-18": {
+      "score": 3.5,
+      "votes": 297368,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mWzw7oZ",
+      "sourceTitle": "블랙 팬서",
+      "sourceYear": 2018
+    },
+    "movie-19": {
+      "score": 4,
+      "votes": 320764,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/m5DGQDQ",
+      "sourceTitle": "어벤져스: 인피니티 워",
+      "sourceYear": 2018
+    },
+    "movie-50": {
+      "score": 3.6,
+      "votes": 197138,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mWvkxbr",
+      "sourceTitle": "데드풀 2",
+      "sourceYear": 2018
+    },
+    "movie-20": {
+      "score": 3.5,
+      "votes": 222903,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mdMgNAJ",
+      "sourceTitle": "앤트맨과 와스프",
+      "sourceYear": 2018
+    },
+    "movie-21": {
+      "score": 3.3,
+      "votes": 195114,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mWvkVBx",
+      "sourceTitle": "캡틴 마블",
+      "sourceYear": 2019
+    },
+    "movie-22": {
+      "score": 4.1,
+      "votes": 273843,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mdBzNnP",
+      "sourceTitle": "어벤져스: 엔드게임",
+      "sourceYear": 2019
+    },
+    "movie-23": {
+      "score": 3.9,
+      "votes": 419300,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/m5nQrpo",
+      "sourceTitle": "스파이더맨: 파 프롬 홈",
+      "sourceYear": 2019
+    },
+    "movie-24": {
+      "score": 3.5,
+      "votes": 120801,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mOP03gg",
+      "sourceTitle": "블랙 위도우",
+      "sourceYear": 2021
+    },
+    "movie-25": {
+      "score": 3,
+      "votes": 85434,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mWyaxMN",
+      "sourceTitle": "샹치와 텐 링즈의 전설",
+      "sourceYear": 2021
+    },
+    "movie-26": {
+      "score": 2.8,
+      "votes": 77005,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/m5r3G2E",
+      "sourceTitle": "이터널스",
+      "sourceYear": 2021
+    },
+    "movie-27": {
+      "score": 3.9,
+      "votes": 200561,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mOVP23Z",
+      "sourceTitle": "스파이더맨: 노 웨이 홈",
+      "sourceYear": 2021
+    },
+    "movie-28": {
+      "score": 3.1,
+      "votes": 131929,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mOkov88",
+      "sourceTitle": "닥터 스트레인지: 대혼돈의 멀티버스",
+      "sourceYear": 2022
+    },
+    "movie-29": {
+      "score": 2.9,
+      "votes": 75005,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mOVPq1R",
+      "sourceTitle": "토르: 러브 앤 썬더",
+      "sourceYear": 2022
+    },
+    "movie-30": {
+      "score": 2.9,
+      "votes": 55988,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mOVPloB",
+      "sourceTitle": "블랙 팬서: 와칸다 포에버",
+      "sourceYear": 2022
+    },
+    "movie-31": {
+      "score": 2.7,
+      "votes": 30833,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mO2PpEa",
+      "sourceTitle": "앤트맨과 와스프: 퀀텀매니아",
+      "sourceYear": 2023
+    },
+    "movie-32": {
+      "score": 4,
+      "votes": 116841,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/m53NXbn",
+      "sourceTitle": "가디언즈 오브 갤럭시: Volume 3",
+      "sourceYear": 2023
+    },
+    "movie-33": {
+      "score": 2.4,
+      "votes": 14737,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mOkLqRj",
+      "sourceTitle": "더 마블스",
+      "sourceYear": 2023
+    },
+    "movie-37": {
+      "score": 3.2,
+      "votes": 64005,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/md6re8q",
+      "sourceTitle": "데드풀과 울버린",
+      "sourceYear": 2024
+    },
+    "movie-34": {
+      "score": 2.8,
+      "votes": 29749,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/m5Zl0BR",
+      "sourceTitle": "캡틴 아메리카: 브레이브 뉴 월드",
+      "sourceYear": 2025
+    },
+    "movie-35": {
+      "score": 3.3,
+      "votes": 39858,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mWpbNRm",
+      "sourceTitle": "썬더볼츠*",
+      "sourceYear": 2025
+    },
+    "movie-38": {
+      "score": 2.8,
+      "votes": 21976,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mdj2VoD",
+      "sourceTitle": "판타스틱 4: 새로운 출발",
+      "sourceYear": 2025
+    },
+    "movie-41": {
+      "score": 3.8,
+      "votes": 122272,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/m5ZlwRe",
+      "sourceTitle": "스파이더맨: 브랜드 뉴 데이",
+      "sourceYear": 2026
+    },
+    "agents-shield-s1": {
+      "score": 3.6,
+      "votes": 118076,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tRaBG8P",
+      "sourceTitle": "에이전트 오브 쉴드 시즌 1",
+      "sourceYear": 2013
+    },
+    "agents-shield-s2": {
+      "score": 3.7,
+      "votes": 29956,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tR5BqpP",
+      "sourceTitle": "에이전트 오브 쉴드 시즌 2",
+      "sourceYear": 2014
+    },
+    "agent-carter-s1": {
+      "score": 3.4,
+      "votes": 98885,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tRMe4pR",
+      "sourceTitle": "에이전트 카터 시즌 1",
+      "sourceYear": 2015
+    },
+    "daredevil-s1": {
+      "score": 3.8,
+      "votes": 25056,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tEqK8ZP",
+      "sourceTitle": "데어데블 시즌 1",
+      "sourceYear": 2015
+    },
+    "agents-shield-s3": {
+      "score": 3.7,
+      "votes": 9225,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tR28wdl",
+      "sourceTitle": "에이전트 오브 쉴드 시즌 3",
+      "sourceYear": 2015
+    },
+    "jessica-jones-s1": {
+      "score": 3.6,
+      "votes": 12224,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tRpdJ9R",
+      "sourceTitle": "제시카 존스 시즌 1",
+      "sourceYear": 2015
+    },
+    "agent-carter-s2": {
+      "score": 3.6,
+      "votes": 11741,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tPeOKdE",
+      "sourceTitle": "에이전트 카터 시즌 2",
+      "sourceYear": 2016
+    },
+    "daredevil-s2": {
+      "score": 3.7,
+      "votes": 11874,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tPvQ0yR",
+      "sourceTitle": "데어데블 시즌 2",
+      "sourceYear": 2016
+    },
+    "agents-shield-s4": {
+      "score": 3.8,
+      "votes": 3039,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tR28bdl",
+      "sourceTitle": "에이전트 오브 쉴드 시즌 4",
+      "sourceYear": 2016
+    },
+    "inhumans-s1": {
+      "score": 1.6,
+      "votes": 303,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tE1aQ0E",
+      "sourceTitle": "인휴먼즈",
+      "sourceYear": 2017
+    },
+    "punisher-s1": {
+      "score": 3.8,
+      "votes": 6505,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tRa3QLl",
+      "sourceTitle": "퍼니셔 시즌 1",
+      "sourceYear": 2017
+    },
+    "runaways-s1": {
+      "score": 2.9,
+      "votes": 228,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tPvKbyl",
+      "sourceTitle": "런어웨이즈 시즌 1",
+      "sourceYear": 2017
+    },
+    "agents-shield-s5": {
+      "score": 3.8,
+      "votes": 1595,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tE0J5yP",
+      "sourceTitle": "에이전트 오브 쉴드 시즌 5",
+      "sourceYear": 2017
+    },
+    "jessica-jones-s2": {
+      "score": 3.4,
+      "votes": 3063,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tlOJXDP",
+      "sourceTitle": "제시카 존스 시즌 2",
+      "sourceYear": 2018
+    },
+    "daredevil-s3": {
+      "score": 4,
+      "votes": 4797,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tPDyx1l",
+      "sourceTitle": "데어데블 시즌 3",
+      "sourceYear": 2018
+    },
+    "runaways-s2": {
+      "score": 3,
+      "votes": 107,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tEgo7mE",
+      "sourceTitle": "런어웨이즈 시즌 2",
+      "sourceYear": 2018
+    },
+    "punisher-s2": {
+      "score": 3.4,
+      "votes": 2848,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tPy8v3g",
+      "sourceTitle": "퍼니셔 시즌 2",
+      "sourceYear": 2019
+    },
+    "agents-shield-s6": {
+      "score": 3.7,
+      "votes": 1044,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tPJZQQQ",
+      "sourceTitle": "에이전트 오브 쉴드 시즌 6",
+      "sourceYear": 2019
+    },
+    "jessica-jones-s3": {
+      "score": 3.4,
+      "votes": 1523,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tRX5bmO",
+      "sourceTitle": "제시카 존스 시즌 3",
+      "sourceYear": 2019
+    },
+    "runaways-s3": {
+      "score": 2.5,
+      "votes": 60,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tlLry5z",
+      "sourceTitle": "런어웨이즈 시즌 3",
+      "sourceYear": 2019
+    },
+    "agents-shield-s7": {
+      "score": 4.1,
+      "votes": 796,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tlLrZyK",
+      "sourceTitle": "에이전트 오브 쉴드 시즌 7",
+      "sourceYear": 2020
+    },
+    "wandavision-s1": {
+      "score": 4,
+      "votes": 42760,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tR72e4k",
+      "sourceTitle": "완다비전",
+      "sourceYear": 2021
+    },
+    "falcon-winter-soldier-s1": {
+      "score": 3.2,
+      "votes": 14905,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tEojN45",
+      "sourceTitle": "팔콘과 윈터 솔져",
+      "sourceYear": 2021
+    },
+    "loki-s1": {
+      "score": 3.6,
+      "votes": 27500,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tRbqnV5",
+      "sourceTitle": "로키 시즌 1",
+      "sourceYear": 2021
+    },
+    "what-if-s1": {
+      "score": 3.6,
+      "votes": 10757,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tlGNQpb",
+      "sourceTitle": "왓 이프...? 시즌 1",
+      "sourceYear": 2021
+    },
+    "hawkeye-s1": {
+      "score": 3.4,
+      "votes": 17559,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tEkOJya",
+      "sourceTitle": "호크아이",
+      "sourceYear": 2021
+    },
+    "moon-knight-s1": {
+      "score": 3.7,
+      "votes": 19724,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tlnN9Ke",
+      "sourceTitle": "문나이트",
+      "sourceYear": 2022
+    },
+    "ms-marvel-s1": {
+      "score": 2.6,
+      "votes": 5761,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tRMx7Bq",
+      "sourceTitle": "미즈 마블",
+      "sourceYear": 2022
+    },
+    "i-am-groot-s1": {
+      "score": 3.5,
+      "votes": 4311,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tEKzxak",
+      "sourceTitle": "나는 그루트다 시즌 1",
+      "sourceYear": 2022
+    },
+    "she-hulk-s1": {
+      "score": 2.6,
+      "votes": 5872,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tRNg74z",
+      "sourceTitle": "변호사 쉬헐크",
+      "sourceYear": 2022
+    },
+    "secret-invasion-s1": {
+      "score": 2.4,
+      "votes": 3074,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tRaD3xz",
+      "sourceTitle": "시크릿 인베이젼",
+      "sourceYear": 2022
+    },
+    "i-am-groot-s2": {
+      "score": 3.4,
+      "votes": 1788,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tlGNqaD",
+      "sourceTitle": "나는 그루트다 시즌 2",
+      "sourceYear": 2023
+    },
+    "loki-s2": {
+      "score": 4,
+      "votes": 12205,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tPDOjNL",
+      "sourceTitle": "로키 시즌 2",
+      "sourceYear": 2023
+    },
+    "what-if-s2": {
+      "score": 3.1,
+      "votes": 2713,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tPVdye4",
+      "sourceTitle": "왓 이프...? 시즌 2",
+      "sourceYear": 2023
+    },
+    "echo-s1": {
+      "score": 2.4,
+      "votes": 1160,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tlObjaD",
+      "sourceTitle": "에코",
+      "sourceYear": 2023
+    },
+    "x-men-97-s1": {
+      "score": 3.9,
+      "votes": 567,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tEgMAwe",
+      "sourceTitle": "엑스맨 '97 시즌 1",
+      "sourceYear": 2023
+    },
+    "agatha-s1": {
+      "score": 3.5,
+      "votes": 4166,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tR2eYKv",
+      "sourceTitle": "전부 애거사 짓이야",
+      "sourceYear": 2024
+    },
+    "what-if-s3": {
+      "score": 2.4,
+      "votes": 1129,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tEqZvXv",
+      "sourceTitle": "왓 이프...? 시즌 3",
+      "sourceYear": 2024
+    },
+    "daredevil-born-again-s1": {
+      "score": 3.7,
+      "votes": 2421,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tR2eZqe",
+      "sourceTitle": "데어데블: 본 어게인 시즌 1",
+      "sourceYear": 2025
+    },
+    "ironheart-s1": {
+      "score": 1.8,
+      "votes": 998,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tPDO93J",
+      "sourceTitle": "아이언하트",
+      "sourceYear": 2025
+    },
+    "eyes-wakanda-s1": {
+      "score": 2.7,
+      "votes": 239,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tPVdwQN",
+      "sourceTitle": "아이즈 오브 와칸다",
+      "sourceYear": 2025
+    },
+    "marvel-zombies-s1": {
+      "score": 2.9,
+      "votes": 923,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tEqZow2",
+      "sourceTitle": "마블 좀비스",
+      "sourceYear": 2025
+    },
+    "wonder-man-s1": {
+      "score": 3.7,
+      "votes": 1913,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tRB6D46",
+      "sourceTitle": "원더맨",
+      "sourceYear": 2026
+    },
+    "daredevil-born-again-s2": {
+      "score": 3.9,
+      "votes": 1479,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tPvbG6w",
+      "sourceTitle": "데어데블: 본 어게인 시즌 2",
+      "sourceYear": 2026
+    },
+    "x-men-97-s2": {
+      "score": 3.4,
+      "votes": 155,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tE0m15N",
+      "sourceTitle": "엑스맨 '97 시즌 2",
+      "sourceYear": 2026
+    },
+    "visionquest-s1": {
+      "score": 3.8,
+      "votes": 2386,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tR5KLdN",
+      "sourceTitle": "비전퀘스트",
+      "sourceYear": 2026
+    },
+    "special-werewolf": {
+      "score": 3.1,
+      "votes": 2740,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mWpb13x",
+      "sourceTitle": "웨어울프 바이 나이트",
+      "sourceYear": 2022
+    },
+    "special-consultant": {
+      "score": 3.2,
+      "votes": 3036,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mWyJQKM",
+      "sourceTitle": "마블 원샷: 컨설턴트",
+      "sourceYear": 2011
+    },
+    "special-all-hail": {
+      "score": 3.2,
+      "votes": 2818,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/m5nQ3Ko",
+      "sourceTitle": "마블 원샷: 왕을 경배하라",
+      "sourceYear": 2014
+    },
+    "special-punisher-special": {
+      "score": 3.2,
+      "votes": 1986,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mOAkbyE",
+      "sourceTitle": "퍼니셔: 원 라스트 킬",
+      "sourceYear": 2026
+    },
+    "movie-58": {
+      "score": 3.8,
+      "votes": 364952,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mJ5xPE5",
+      "sourceTitle": "엑스맨",
+      "sourceYear": 2000
+    },
+    "movie-42": {
+      "score": 3.9,
+      "votes": 788776,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mBOkBwW",
+      "sourceTitle": "스파이더맨",
+      "sourceYear": 2002
+    },
+    "movie-6": {
+      "score": 4.2,
+      "votes": 1897594,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mOVgp1d",
+      "sourceTitle": "어벤져스",
+      "sourceYear": 2012
+    },
+    "luke-cage-s1": {
+      "score": 3.3,
+      "votes": 4176,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tE0k76l",
+      "sourceTitle": "마블 루크 케이지 시즌 1",
+      "sourceYear": 2016
+    },
+    "iron-fist-s1": {
+      "score": 2.2,
+      "votes": 3077,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tPdM4yl",
+      "sourceTitle": "마블 아이언 피스트 시즌 1",
+      "sourceYear": 2017
+    },
+    "defenders-s1": {
+      "score": 2.9,
+      "votes": 3735,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tEm3vkP",
+      "sourceTitle": "마블 디펜더스 시즌 1",
+      "sourceYear": 2017
+    },
+    "cloak-dagger-s1": {
+      "score": 2.8,
+      "votes": 198,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tPyaN9P",
+      "sourceTitle": "클록 & 대거 시즌 1",
+      "sourceYear": 2018
+    },
+    "luke-cage-s2": {
+      "score": 3.1,
+      "votes": 1030,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tRpMZBP",
+      "sourceTitle": "마블 루크 케이지 시즌 2",
+      "sourceYear": 2018
+    },
+    "iron-fist-s2": {
+      "score": 2.6,
+      "votes": 790,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tEQyVgE",
+      "sourceTitle": "마블 아이언 피스트 시즌 2",
+      "sourceYear": 2018
+    },
+    "cloak-dagger-s2": {
+      "score": 2.5,
+      "votes": 81,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tPy8559",
+      "sourceTitle": "클록 & 대거 시즌 2",
+      "sourceYear": 2019
+    },
+    "friendly-spider-man-s1": {
+      "score": 3.7,
+      "votes": 631,
+      "scope": "season",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/tlObmrz",
+      "sourceTitle": "당신의 친절한 이웃 스파이더맨 시즌 1",
+      "sourceYear": 2025
+    },
+    "special-guardians-holiday": {
+      "score": 3.5,
+      "votes": 15847,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/m5aglYN",
+      "sourceTitle": "가디언즈 오브 갤럭시 홀리데이 스페셜",
+      "sourceYear": 2022
+    },
+    "special-thor-hammer": {
+      "score": 3.4,
+      "votes": 3451,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mdRL6Zv",
+      "sourceTitle": "마블 원샷: 토르의 망치를 가지러 가던 길의 기묘한 사건",
+      "sourceYear": 2011
+    },
+    "special-item47": {
+      "score": 3.2,
+      "votes": 3409,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mO8Kmg2",
+      "sourceTitle": "마블 원샷: 항목 47",
+      "sourceYear": 2012
+    },
+    "special-agent-carter-short": {
+      "score": 3.6,
+      "votes": 3277,
+      "scope": "movie",
+      "checkedAt": "2026-12-02",
+      "sourceUrl": "https://pedia.watcha.com/ko/contents/mdRL67y",
+      "sourceTitle": "마블 원샷: 카터 요원",
+      "sourceYear": 2013
+    }
+  },
+  "unmatched": []
+}

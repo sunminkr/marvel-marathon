@@ -1,0 +1,29 @@
+# Dependencies
+/node_modules/
+
+# Generated builds and framework state
+/dist/
+/.next/
+/.vinext/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Test output
+/coverage/
+
+# Package-manager logs
+npm-debug.log*
+
+# Local environment and keys
+.env*
+.dev.vars*
+*.pem
+
+# Local Wrangler state (local D1 database, deploy redirect)
+/.wrangler/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
