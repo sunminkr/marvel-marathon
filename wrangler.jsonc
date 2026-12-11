@@ -4,13 +4,16 @@
   "main": "./worker/index.ts",
   "compatibility_date": "2026-05-15",
   "compatibility_flags": ["nodejs_compat"],
+  // Served only at marvel-marathon.<subdomain>.workers.dev, which Cloudflare Access protects.
+  // Per-version preview URLs are off so there is no second hostname to protect.
+  "workers_dev": true,
+  "preview_urls": false,
   "d1_databases": [
     {
       "binding": "DB",
       "database_name": "marvel-marathon",
-      // Replace with the id printed by `npx wrangler d1 create marvel-marathon`.
-      // The placeholder works for local development only.
-      "database_id": "00000000-0000-4000-8000-000000000000",
+      // Id printed by `npx wrangler d1 create marvel-marathon`. Not a secret.
+      "database_id": "44a29fd3-70d8-4cbf-94f8-542ca09ddcae",
       "migrations_dir": "drizzle",
     },
   ],
