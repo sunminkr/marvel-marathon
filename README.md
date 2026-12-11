@@ -63,7 +63,7 @@ npm run db:migrate:remote
 npm run deploy
 ```
 
-배포가 끝나면 `https://marvel-marathon.<내 서브도메인>.workers.dev` 주소가 출력됩니다. 아직 로그인 설정 전이므로 접속하면 "로그인 정보를 확인하지 못했습니다"가 표시됩니다. 이것이 정상입니다.
+계정에서 처음 배포하면 workers.dev 서브도메인을 정하라고 묻습니다. 계정의 모든 Worker 주소에 쓰이는 이름입니다. 배포가 끝나면 `https://marvel-marathon.<내 서브도메인>.workers.dev` 주소가 출력됩니다. 아직 로그인 설정 전이므로 접속하면 "로그인 정보를 확인하지 못했습니다"가 표시됩니다. 이것이 정상입니다.
 
 ### 3. 접속 허용 목록 만들기
 
@@ -72,7 +72,7 @@ Cloudflare 대시보드에서 **Zero Trust** > **Access controls** > **Policies*
 - Action: **Allow**
 - Include: **Emails**에 본인과 친구들의 이메일을 입력
 
-이메일 일회용 코드 로그인(**One-time PIN**)이 **Zero Trust** > **Settings**의 로그인 방법에 켜져 있는지도 확인합니다.
+이메일 일회용 코드 로그인은 새 Zero Trust 조직에서 기본으로 꺼져 있습니다. **Zero Trust** > **Integrations** > **Identity providers**에서 **Add new identity provider**를 누르고 **One-time PIN**을 추가합니다.
 
 ### 4. Worker를 Access로 보호
 
@@ -89,6 +89,8 @@ Worker가 토큰을 검증하려면 두 값이 필요합니다.
 | -------------------- | --------------------------------------- | ---------------------------------------------------------------------------------------------------- |
 | `ACCESS_TEAM_DOMAIN` | `https://<팀이름>.cloudflareaccess.com` | **Zero Trust** > **Settings**의 팀 도메인                                                            |
 | `ACCESS_AUD`         | Application Audience (AUD) Tag          | **Zero Trust** > **Access controls** > **Applications** > 해당 앱 **Edit** > **Additional settings** |
+
+4단계를 마친 뒤 사이트 주소로 접속하면 `https://<팀이름>.cloudflareaccess.com/cdn-cgi/access/login/...?kid=<AUD>&...` 로그인 페이지로 이동합니다. 이 주소의 앞부분이 팀 도메인이고 `kid` 값이 AUD 태그이므로, 대시보드에서 찾기 어려우면 여기서 확인해도 됩니다.
 
 ```sh
 npx wrangler secret put ACCESS_TEAM_DOMAIN
